@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan Layanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Form Pemesanan Layanan</h2>
+        <form id="bookingForm">
+
+            <!-- Nama Pemesan -->
+            <label for="nama">Nama Pemesan</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <!-- Nomor Telepon -->
+            <label for="telp">Nomor Telepon</label>
+            <input type="tel" id="telp" name="telp" required>
+
+            <!-- Jenis Layanan -->
+            <label>Jenis Layanan</label>
+            <div class="radio-group">
+                <label><input type="radio" name="layanan" value="VIP"> VIP</label>
+                <label><input type="radio" name="layanan" value="Reguler"> Reguler</label>
+                <label><input type="radio" name="layanan" value="Platinum"> Platinum</label>
+            </div>
+
+            <!-- Tanggal Pemesanan -->
+            <label for="tanggal">Tanggal Pemesanan</label>
+            <input type="date" id="tanggal" name="tanggal" required>
+
+            <!-- Jumlah Tiket -->
+            <label for="jumlah">Jumlah Tiket</label>
+            <input type="number" id="jumlah" name="jumlah" min="1" max="10" required>
+
+            <!-- Metode Pembayaran -->
+            <label>Metode Pembayaran</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="bayar" value="Transfer Bank"> Transfer Bank</label>
+                <label><input type="checkbox" name="bayar" value="Kartu Kredit"> Kartu Kredit</label>
+                <label><input type="checkbox" name="bayar" value="E-Wallet"> E-Wallet</label>
+            </div>
+
+            <!-- Catatan Khusus -->
+            <label for="catatan">Catatan Khusus (Opsional)</label>
+            <textarea id="catatan" name="catatan" rows="4"></textarea>
+
+            <!-- Submit -->
+            <button type="submit">Pesan Sekarang</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
